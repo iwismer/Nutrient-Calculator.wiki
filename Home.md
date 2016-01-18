@@ -2,10 +2,10 @@ Welcome to the ICS4U-Final-Project wiki!
 
 To do:
 
-Deleting recipes
-Deleting an ingredient
-Comment code
-Settings
-Material Design everything
-Quantity input and quantity name for recipe
-Print to pdf button
+* Deleting recipes
+* Deleting an ingredient
+* Comment code
+* Settings
+* Material Design everything
+* Quantity input and quantity name for recipe
+* Print to pdf button
