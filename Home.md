@@ -9,3 +9,4 @@ To do:
 * Material Design everything
 * Quantity input and quantity name for recipe
 * Print to pdf button
+* Keyboard pops up when create a recipe is opened
