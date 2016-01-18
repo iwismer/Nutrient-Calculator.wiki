@@ -7,7 +7,7 @@ To do:
 * Comment code
 * Settings
 * Material Design everything
-* Quantity input and quantity name for recipe
+* Quantity input and quantity name for recipe (RESOLVED)
 * Print to pdf button (RESOLVED)
 * Keyboard pops up when create a recipe is opened (RESOLVED)
 * Save button in ingredient creator (or save option when activity closes)
