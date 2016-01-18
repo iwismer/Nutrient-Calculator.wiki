@@ -11,3 +11,4 @@ To do:
 * Print to pdf button (RESOLVED)
 * Keyboard pops up when create a recipe is opened (RESOLVED)
 * Save button in ingredient creator (or save option when activity closes)
+* Splash screen
