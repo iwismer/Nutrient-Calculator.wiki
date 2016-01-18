@@ -1,10 +1,11 @@
 Welcome to the ICS4U-Final-Project wiki!
 
-Stuff that can be accomplished
+To do:
 
-Button
--Normal Click
--Long Click
-
-Keyboard
--Set bottom right button to different things
+Deleting recipes
+Deleting an ingredient
+Comment code
+Settings
+Material Design everything
+Quantity input and quantity name for recipe
+Print to pdf button
