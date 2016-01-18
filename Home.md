@@ -6,7 +6,7 @@ To do:
 * Deleting an ingredient
 * Comment code
 * Settings
-* Material Design everything
+* Material Design everything (SOMEWHAT RESOLVED, DOUBLE CHECK***)
 * Quantity input and quantity name for recipe (RESOLVED)
 * Print to pdf button (RESOLVED)
 * Keyboard pops up when create a recipe is opened (RESOLVED)
