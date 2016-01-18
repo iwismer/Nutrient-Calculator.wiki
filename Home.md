@@ -2,7 +2,7 @@ Welcome to the ICS4U-Final-Project wiki!
 
 To do:
 
-* Deleting recipes (RESOLVED
+* Deleting recipes (RESOLVED)
 * Deleting an ingredient
 * Comment code
 * Settings
