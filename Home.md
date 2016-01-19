@@ -4,9 +4,9 @@ To do:
 
 * Deleting recipes (RESOLVED)
 * Deleting an ingredient
-* Comment code
-* Settings
-* Widgets
+* Comment code 
+* Settings (Done, waiting to implement about)
+* Widgets (Not enough time, gonna implement unit conversion)
 * Material Design everything (SOMEWHAT RESOLVED, DOUBLE CHECK***)
 * Quantity input and quantity name for recipe (RESOLVED)
 * Print to pdf button (RESOLVED)
