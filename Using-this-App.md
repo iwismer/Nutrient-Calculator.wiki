@@ -3,9 +3,11 @@ Welcome to the ICS4U-Final-Project wiki!
 The Nutrient Calculator is an app desinged to help you eat better. In this app you can add your favorite recipes and find out their nutrient values. It's also an easy way to organize your recipes and print them out in on convenient place.
 
 # Splash Screen
+<img src="http://i.imgur.com/3eAEymW.png" width="300">
+
 The app can take up to 20 seconds to load. Please be patient. It's slow loading at startup means that it will be much faster when calculating and saving so that you don't have to wait later on.
 # The List of Recipes
-<img src="http://i.imgur.com/n9MgIfH.png" width="300">
+<img src="http://i.imgur.com/LTFNNnV.png" width="300">
 
 This app comes with a few example recipes to get you started. Whenever you create a new recipe it will appear at the bottom of the list here. Tap on a recipe to open it up.
 
