@@ -41,7 +41,7 @@ To begin a search tap in the search bar at the top. Press the search button on t
 When you have found the desired item, tap it begin entering the measurement.
 
 # Selecting the measurement
-<img src="http://i.imgur.com/oGamTty.png" width="300">
+<img src="http://i.imgur.com/Pbz4Acb.png" width="300">
 
 The first menu allows you to select what type of measurement you want to use. The "Other" option simply gives all of the measures available in the database. These are often helpful when you want something like "1 Large Egg".
 
