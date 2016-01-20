@@ -5,7 +5,7 @@ The Nutrient Calculator is an app desinged to help you eat better. In this app y
 # Splash Screen
 The app can take up to 20 seconds to load. Please be patient. It's slow loading at startup means that it will be much faster when calculating and saving so that you don't have to wait later on.
 # The List of Recipes
-<img src="http://i.imgur.com/n9MgIfH.png" width="400">
+<img src="http://i.imgur.com/n9MgIfH.png" width="300">
 
 This app comes with a few example recipes to get you started. Whenever you create a new recipe it will appear at the bottom of the list here. Tap on a recipe to open it up.
 
@@ -14,7 +14,7 @@ Swiping a recipe to the side will delete it. Accidentally deleted your favorite 
 To create a new recipe simply press the add button at the bottom right.
 
 # Creating a Recipe
-<img src="http://i.imgur.com/oGamTty.png" width="400">   <img src="http://i.imgur.com/TkgUHM3.png" width="400">
+<img src="http://i.imgur.com/oGamTty.png" width="300">   <img src="http://i.imgur.com/TkgUHM3.png" width="300">
 
 You can change the title of the recipe by tapping on it
 
@@ -32,7 +32,7 @@ Delete an ingredient by swiping it to either side. A deleted ingredient can be r
 
 To print the recipe press the print button at the top. If you're running marshmallow make sure that you have granted storage permissions to the app! The recipe will be opened as soon as it is printed, but it can be accessed later on as it is saved the the "Recipes" folder on the internal storage of the device.
 #Searching
-<img src="http://i.imgur.com/AomMoF6.png" width="400">   <img src="http://i.imgur.com/3DSyxZ7.png" width="400">
+<img src="http://i.imgur.com/AomMoF6.png" width="300">   <img src="http://i.imgur.com/3DSyxZ7.png" width="300">
 
 To begin a search tap in the search bar at the top. Press the search button on the keyboard to search.
 
@@ -41,7 +41,7 @@ To begin a search tap in the search bar at the top. Press the search button on t
 When you have found the desired item, tap it begin entering the measurement.
 
 # Selecting the measurement
-<img src="http://i.imgur.com/oGamTty.png" width="400">
+<img src="http://i.imgur.com/oGamTty.png" width="300">
 
 The first menu allows you to select what type of measurement you want to use. The "Other" option simply gives all of the measures available in the database. These are often helpful when you want something like "1 Large Egg".
 
@@ -51,7 +51,7 @@ The last thing to do is select the quantity. Insert into the box the number of t
 
 When you have selected the measure and quantity that you want, press the check mark at the top of the screen. This will save the ingredient and recipe, as well as return you to the recipe creation screen.
 
-<img src="http://i.imgur.com/QKrW8VV.png" width="400">
+<img src="http://i.imgur.com/QKrW8VV.png" width="300">
 
 To do:
 
