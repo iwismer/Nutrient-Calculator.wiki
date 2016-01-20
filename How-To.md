@@ -51,19 +51,4 @@ The last thing to do is select the quantity. Insert into the box the number of t
 
 When you have selected the measure and quantity that you want, press the check mark at the top of the screen. This will save the ingredient and recipe, as well as return you to the recipe creation screen.
 
-<img src="http://i.imgur.com/QKrW8VV.png" width="300">
-
-To do:
-
-* Deleting recipes (RESOLVED)
-* Deleting an ingredient (RESOLVED)
-* Comment code 
-* Settings (Done, waiting to implement about)
-* Widgets (Not enough time, gonna implement unit conversion)
-* Material Design everything (SOMEWHAT RESOLVED, DOUBLE CHECK***)
-* Quantity input and quantity name for recipe (RESOLVED)
-* Print to pdf button (RESOLVED)
-* Keyboard pops up when create a recipe is opened (RESOLVED)
-* Main Activity closes after pressing the add button and going back (RESOLVED)
-* Save button in ingredient creator (or save option when activity closes) (RESOLVED)
-* Splash screen (RESOLVED)
+<img src="http://i.imgur.com/LGVfrvL.png" width="300">
